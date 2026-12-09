@@ -1,0 +1,7 @@
+/build/
+/.tools/
+/.venv/
+__pycache__/
+pan*
+*.trail
+_spin_nvr.tmp

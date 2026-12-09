@@ -1,0 +1,13 @@
+[
+  {"id": 1, "name": "nominal", "expect": "app_started"},
+  {"id": 2, "name": "wrong_session", "expect": "rejected_before_write"},
+  {"id": 3, "name": "early_erase", "expect": "rejected_before_erase"},
+  {"id": 4, "name": "bad_manifest", "expect": "rejected_before_erase"},
+  {"id": 5, "name": "bad_block_crc", "expect": "rejected_before_write"},
+  {"id": 6, "name": "out_of_order", "expect": "rejected_before_write"},
+  {"id": 7, "name": "lost_first_reply", "expect": "app_started_without_duplicate_write"},
+  {"id": 8, "name": "lost_all_replies", "expect": "diagnosed_without_advance"},
+  {"id": 9, "name": "early_verify", "expect": "partial_image_not_verified"},
+  {"id": 10, "name": "bad_image_crc", "expect": "complete_image_not_verified"},
+  {"id": 11, "name": "early_commit", "expect": "partial_image_not_committed"}
+]
